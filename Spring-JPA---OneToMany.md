@@ -5,7 +5,7 @@
     - 관계를 맺기 위한 Entity Class를 정의함
   - cascade
     - 현 Entity를 변경할 때 관계를 맺은 Entity의 변경 전략을 결정하는데, 다음과 같은 Enum 타입이 존재
-      - ALL
+      - ALL - 모든 Cascade 적용
       - PERSIST - 엔티티를 생성하고, 연관 엔티티를 추가하였을 때 `persist()`를 수행하면 연관 엔티티도 함께 `persist()`가 수행됨.  만약 연관 엔티티가 DB에 등록된 키값을 가지고 있다면 `detached entity passed to persist Exception`이 발생한다.
       - MERGE - 트랜잭션이 종료되고 `detach`상태에서 연관 엔티티를 추가하거나 변경된 이후에 부모 엔티티가 `merge()`를 수행하게 되면 변경사항이 적용된다. (연관 엔티티의 추가 및 수정 모두 반영됨)
       - REMOVE - 삭제 시 연관된 엔티티도 같이 삭제됨
