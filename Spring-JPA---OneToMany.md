@@ -24,6 +24,10 @@
   - 유저와 유저의 메일 카테고리와 같은 곳에서 활용됨
   - 또 다른 예시로는 한 사람은 여러 대의 휴대폰을 가질 수 있는 상황을 생각해보면 될 듯함
 
+[Reference 1](https://jdm.kr/blog/141)
+
+[Reference 2](https://postitforhooney.tistory.com/entry/JavaJPAHibernate-CascadeType%EB%9E%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%EC%A2%85%EB%A5%98)
+
 ---
 ### 궁금한 점
 - orphanRemoval vs Cascade.REMOVE
