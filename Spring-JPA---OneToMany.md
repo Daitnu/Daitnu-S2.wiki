@@ -1,8 +1,4 @@
-## Spring JPA
-
-## 단방향 관계
-
-**@OneToMany**
+### @OneToMany
 - 1:N관계를 맺을 때 사용
 - 다음과 같은 옵션이 있음
   - targetEntity
