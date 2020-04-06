@@ -66,7 +66,7 @@ IllegalArgumentException - if id is null.
 - `getOne()` - 객체의 속성에 접근할 필요가 없을 때(User에서 User가 가지고 있는 Category에 접근할 필요가 없을 때)
 - `findById()` - 객체의 모든 속성에 접근할 필요가 있을 때(User에서 Category에 접근할 필요가 있을 때)
 
-[**em.getReference** vs **em.find**](https://stackoverflow.com/questions/1607532/when-to-use-entitymanager-find-vs-entitymanager-getreference-with-jpa)
+- 문득 궁금해서 찾아본 것 [**em.getReference** vs **em.find**](https://stackoverflow.com/questions/1607532/when-to-use-entitymanager-find-vs-entitymanager-getreference-with-jpa)
 
 ---
 
