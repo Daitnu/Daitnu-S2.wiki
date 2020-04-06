@@ -59,7 +59,7 @@ IllegalArgumentException - if id is null.
 |구분|getOne()|findById()|
 |:---:|:---:|:---:|
 |Loading 방식|Lazy-loading|Eager-loading|
-|Returns or Throws|`Entity Reference` or `EntityNotFoundException`|`Entity` or `null`|
+|Returns|`Entity Reference` or `EntityNotFoundException`|`Entity` or `null`|
 |Performance|△|▽|
 
 **언제 뭘 써야함?**
